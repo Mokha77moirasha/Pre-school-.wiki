@@ -1,0 +1,5 @@
+Children are most commonly enrolled in preschool between the ages of three and five, though those as young as two can attend some schools, [pre school](https://www.ecdhub.com/) is different from traditional day care in that their emphasis is learning and development rather than enabling parents to work or pursue other activities.
+
+Contact us today! For More Information Visit Our Website: https://www.ecdhub.com/ 
+
+Over 100+ best handpicked teachers along with 70+ cartoon animation artist making everyday innovative early childhood content week-wise, age wise and 20+ subject wise. Yes, we are not limited to STEM but one step ahead with rich content for kids age up to 8 years and now additionally for parents and teachers all inclusive. Platform includes everything from learning videos, lessons, quizzes, mini games along with certification and badges. 
